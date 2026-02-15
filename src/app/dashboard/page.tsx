@@ -2,7 +2,7 @@
 
 import { useAuth } from '@/context/auth-provider';
 import { useRouter } from 'next/navigation';
-import { useEffect, useState, Suspense } from 'react';
+import { useEffect, useState } from 'react';
 import type { Event } from '@/lib/types';
 import { getRegisteredEventsForUser } from '@/lib/actions';
 import { EventListDashboard } from '@/components/dashboard/event-list-dashboard';
@@ -100,9 +100,7 @@ export default function DashboardPage() {
           )}
         </div>
         <div className="lg:col-span-1">
-          <Suspense fallback={<Skeleton className="h-96 w-full" />}>
-            <SuggestedEvents userId={user.id} />
-          </Suspense>
+          <SuggestedEvents userId={user.id} />
         </div>
       </div>
     </div>

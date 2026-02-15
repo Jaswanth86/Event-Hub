@@ -1,3 +1,5 @@
+'use client';
+
 import { getEventSuggestions } from '@/lib/actions';
 import {
   Card,
@@ -8,9 +10,65 @@ import {
 } from '@/components/ui/card';
 import { Lightbulb } from 'lucide-react';
 import { EventCard } from './event-card';
+import { useEffect, useState } from 'react';
+import type { Event } from '@/lib/types';
+import { Skeleton } from '@/components/ui/skeleton';
 
-export async function SuggestedEvents({ userId }: { userId: string }) {
-  const { suggestions, reasoning } = await getEventSuggestions(userId);
+export function SuggestedEvents({ userId }: { userId: string }) {
+  const [suggestions, setSuggestions] = useState<Event[]>([]);
+  const [reasoning, setReasoning] = useState('');
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    if (!userId) {
+      setIsLoading(false);
+      return;
+    }
+
+    let isMounted = true;
+    setIsLoading(true);
+
+    getEventSuggestions(userId)
+      .then((data) => {
+        if (isMounted) {
+          setSuggestions(data.suggestions);
+          setReasoning(data.reasoning);
+        }
+      })
+      .finally(() => {
+        if (isMounted) {
+          setIsLoading(false);
+        }
+      });
+
+    return () => {
+      isMounted = false;
+    };
+  }, [userId]);
+
+  if (isLoading) {
+    return (
+      <Card className="sticky top-20">
+        <CardHeader>
+          <div className="flex items-center gap-2">
+            <Lightbulb className="h-6 w-6 text-primary" />
+            <CardTitle>For You</CardTitle>
+          </div>
+          <CardDescription>
+            AI-powered suggestions based on your activity.
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="space-y-4">
+          <Skeleton className="h-36 w-full" />
+          <Skeleton className="h-36 w-full" />
+          <div className="space-y-2 pt-4">
+            <Skeleton className="h-4 w-3/4" />
+            <Skeleton className="h-4 w-full" />
+          </div>
+        </CardContent>
+      </Card>
+    );
+  }
 
   return (
     <Card className="sticky top-20">
@@ -28,8 +86,11 @@ export async function SuggestedEvents({ userId }: { userId: string }) {
           <div className="space-y-6">
             <div className="space-y-4">
               {suggestions.map((event) => (
-                <div key={event.id} className="transform transition-transform hover:scale-105">
-                   <EventCard event={event} />
+                <div
+                  key={event.id}
+                  className="transform transition-transform hover:scale-105"
+                >
+                  <EventCard event={event} />
                 </div>
               ))}
             </div>
