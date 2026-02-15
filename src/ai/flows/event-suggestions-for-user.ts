@@ -14,7 +14,7 @@ const EventSuggestionsForUserInputSchema = z.object({
   userPreferences: z
     .string()
     .describe(
-      "A description of the user's general preferences and interests. Examples: \"likes outdoor activities, music festivals\", \"prefers quiet indoor events, tech conferences.\""
+      `A description of the user's general preferences and interests. Examples: "likes outdoor activities, music festivals", "prefers quiet indoor events, tech conferences."`
     ),
   pastRegisteredEventCategories: z
     .array(z.string())
