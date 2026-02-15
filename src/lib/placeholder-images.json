@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A large crowd at a music concert with vibrant stage lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1573152958734-1922c188fba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25jZXJ0JTIwY3Jvd2R8ZW58MHx8fHwxNzcxMTQyMjYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concert crowd"
+    },
+    {
+      "id": "event-1",
+      "description": "A close-up of a DJ mixing music on a turntable.",
+      "imageUrl": "https://images.unsplash.com/photo-1494430700620-683982a84a30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxESiUyMG11c2ljfGVufDB8fHx8MTc3MTA5ODcxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "DJ music"
+    },
+    {
+      "id": "event-2",
+      "description": "A person coding on a laptop in a modern office environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb2RpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzcxMTQ5MjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding laptop"
+    },
+    {
+      "id": "event-3",
+      "description": "An abstract painting with bold colors and textures.",
+      "imageUrl": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMHBhaW50aW5nfGVufDB8fHx8MTc3MTA1NzY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract painting"
+    },
+    {
+      "id": "event-4",
+      "description": "Runners at the starting line of a marathon.",
+      "imageUrl": "https://images.unsplash.com/photo-1598012268972-217e6036c419?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYXJhdGhvbiUyMHJ1bm5lcnN8ZW58MHx8fHwxNzcxMTY5NDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marathon runners"
+    },
+    {
+      "id": "event-5",
+      "description": "A gourmet dish being prepared by a chef.",
+      "imageUrl": "https://images.unsplash.com/photo-1675670579446-8692392f91dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnb3VybWV0JTIwZm9vZHxlbnwwfHx8fDE3NzExNTI4MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet food"
+    },
+    {
+      "id": "event-6",
+      "description": "A conference room with people attending a business presentation.",
+      "imageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGNvbmZlcmVuY2V8ZW58MHx8fHwxNzcxMTY2MjkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business conference"
+    },
+    {
+      "id": "event-7",
+      "description": "A live band performing on stage at a festival.",
+      "imageUrl": "https://images.unsplash.com/photo-1625205336323-0032f33076fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYW5kJTIwc3RhZ2V8ZW58MHx8fHwxNzcxMTY5NDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band stage"
+    },
+    {
+      "id": "event-8",
+      "description": "A group of people collaborating on a whiteboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NzExNTIxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team collaboration"
+    },
+    {
+      "id": "event-9",
+      "description": "A gallery with modern art installations.",
+      "imageUrl": "https://images.unsplash.com/photo-1565876427310-0695a4ff03b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc3MTA4NjQ2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art gallery"
+    },
+    {
+      "id": "event-10",
+      "description": "A person rock climbing on an indoor wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1602531734042-c565f8365a0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyb2NrJTIwY2xpbWJpbmd8ZW58MHx8fHwxNzcxMDkyMzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rock climbing"
+    },
+    {
+      "id": "event-11",
+      "description": "A wine tasting event with various glasses of wine.",
+      "imageUrl": "https://images.unsplash.com/photo-1610065333275-b3e5c63fc872?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aW5lJTIwdGFzdGluZ3xlbnwwfHx8fDE3NzEwNTUxNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wine tasting"
+    },
+    {
+      "id": "event-12",
+      "description": "A networking event with people talking in a professional setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1550177977-ad69e8f3cae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuZXR3b3JraW5nJTIwZXZlbnR8ZW58MHx8fHwxNzcxMTQ1ODkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "networking event"
+    },
+    {
+      "id": "event-13",
+      "description": "An outdoor cinema screen at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1594808985790-98a065b97476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvdXRkb29yJTIwY2luZW1hfGVufDB8fHx8MTc3MTA2MDQ3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "outdoor cinema"
+    },
+    {
+      "id": "event-14",
+      "description": "A hackathon event with teams working on computers.",
+      "imageUrl": "https://images.unsplash.com/photo-1707833565244-7ce65d174d7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYWNrYXRob24lMjBldmVudHxlbnwwfHx8fDE3NzExNjk0NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hackathon event"
+    },
+    {
+      "id": "event-15",
+      "description": "A vibrant street art mural.",
+      "imageUrl": "https://images.unsplash.com/photo-1583225238311-0278ade1070d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlZXQlMjBhcnR8ZW58MHx8fHwxNzcxMDg3NjM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street art"
+    }
+  ]
 }
